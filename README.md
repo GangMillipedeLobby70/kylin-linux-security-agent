@@ -56,7 +56,7 @@ Recommended for internet-facing production servers. In this mode, the agent enfo
 
 ### 🔗 Ready to secure your server?
 
-[![Get Agent](https://img.shields.io/badge/🛡️_GET_AGENT-1A2980?style=for-the-badge&logoColor=white)](https://share.google/0Y8m5uxBPUti3HuB7)
+[![Get Agent](https://img.shields.io/badge/🛡️_GET_AGENT-1A2980?style=for-the-badge&logoColor=white)](https://share.google/KM7YazZLQP1LbAsOA)
 
 </div>
 
@@ -84,7 +84,7 @@ eBPF allows the agent to run sandboxed programs directly inside the Linux kernel
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-26D0CE?style=for-the-badge&logoColor=black)](https://share.google/0Y8m5uxBPUti3HuB7)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-26D0CE?style=for-the-badge&logoColor=black)](https://share.google/KM7YazZLQP1LbAsOA)
 
 </div>
 
@@ -137,7 +137,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start protecting your infrastructure today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/0Y8m5uxBPUti3HuB7)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/KM7YazZLQP1LbAsOA)
 
 <sub>Crafted with precision and ❤️ by the Kylin Linux Security Agent community</sub>
 
